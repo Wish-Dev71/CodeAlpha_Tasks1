@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;   /* Heading upar, calculator neeche */
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #14131b;
+  margin: 0;
+}
+ body{
+            background-image: url(./backgrnd.jpg);
+            background-repeat: "no repeat";
+            background-size: cover;
+     }
+.page-title {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  width: 60%;
+  font-size: 40px;
+  font-weight: bold;
+  color: #ffffff;
+}
+.page-title span{
+  background: linear-gradient(270deg, #DF8908 10% , #B415FF);
+  background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.container {
+  background: rgb(254, 242, 244);
+  padding: 40px;                /* 👈 extra padding for spacious look */
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  text-align: center;
+  width: 350px;                 /* 👈 size increased */
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+h1 {
+  color: #5a2d91;
+  margin-bottom: 20px;
+  font-size: 26px;              /* heading inside calculator bhi bara */
+}
+
+label {
+  font-weight: bold;
+  color: #333;
+  font-size: 16px;
+}
+
+input, button {
+  margin-top: 15px;
+  padding: 15px;                /* 👈 input/button size bara */
+  width: 93%;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 18px;              /* 👈 text size bara */
+}
+
+input {
+  background: #e7e7f4;
+}
+
+button {
+  background: linear-gradient(270deg, #ce861a 10% , #8f1ac6);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #234683, #491382);
+  transform: scale(1.05);
+}
+
+#result {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #333;
+  font-size: 18px;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
